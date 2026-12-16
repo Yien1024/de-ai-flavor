@@ -1,0 +1,4 @@
+interface:
+  display_name: "去 AI 味"
+  short_description: "给中文口播、文档和日常消息去套话，保留原意、格式和作者口吻"
+  default_prompt: "请用 $de-ai-flavor 轻改这段中文，保留原有事实和说话习惯，只给我成稿。"
